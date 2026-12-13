@@ -9,6 +9,8 @@ brew "trash"
 
 cask "appcleaner"
 cask "backblaze"
+cask "claude"
+cask "claude-code"
 cask "downie"
 cask "eaglefiler"
 cask "figma"
