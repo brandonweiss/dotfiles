@@ -25,6 +25,7 @@ cask "orbstack"
 cask "raycast"
 cask "tableplus"
 cask "transmission"
+cask "whatcable"
 cask "zed"
 cask "zed-delta"
 
