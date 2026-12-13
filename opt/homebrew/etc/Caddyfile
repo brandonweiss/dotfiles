@@ -1,3 +1,11 @@
 family.localhost {
 	reverse_proxy localhost:3000
 }
+
+servicestation.localhost {
+	reverse_proxy localhost:3000
+}
+
+handyman.localhost {
+	reverse_proxy localhost:3000
+}
