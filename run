@@ -3,4 +3,9 @@
 scripts/symlink_dotfiles
 brew upgrade
 brew bundle
-scripts/configure_macos.sh
+
+# Unhide the Library folder
+chflags nohidden ~/Library
+
+# Set default screenshot location
+defaults write com.apple.screencapture location ~/Downloads/
