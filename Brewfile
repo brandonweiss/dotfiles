@@ -26,6 +26,7 @@ cask "raycast"
 cask "tableplus"
 cask "transmission"
 cask "zed"
+cask "zed-delta"
 
 mas "DaisyDisk", id: 411_643_860
 mas "Gifski", id: 1_351_639_930
