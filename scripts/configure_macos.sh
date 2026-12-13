@@ -22,9 +22,6 @@ defaults write com.apple.screencapture disable-shadow -bool true
 # Enable subpixel font rendering on non-Apple LCDs
 # defaults write NSGlobalDomain AppleFontSmoothing -int 2
 
-# Up Bluetooth A2DP audio quality
-defaults write com.apple.BluetoothAudioAgent "Apple Bitpool Min (editable)" 40
-
 # Disable animations on Emoji picker opening
 defaults write NSGlobalDomain NSAutomaticWindowAnimationsEnabled -bool false
 
