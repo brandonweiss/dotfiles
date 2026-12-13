@@ -19,9 +19,6 @@ defaults write com.apple.screencapture disable-shadow -bool true
 # Enable full keyboard access for all controls (e.g. enable Tab in modal dialogs)
 # defaults write NSGlobalDomain AppleKeyboardUIMode -int 3
 
-# Enable subpixel font rendering on non-Apple LCDs
-# defaults write NSGlobalDomain AppleFontSmoothing -int 2
-
 # Disable animations on Emoji picker opening
 defaults write NSGlobalDomain NSAutomaticWindowAnimationsEnabled -bool false
 
