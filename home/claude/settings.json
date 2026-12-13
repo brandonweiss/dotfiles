@@ -1,0 +1,13 @@
+{
+	"enabledPlugins": {
+		"figma@claude-plugins-official": true
+	},
+	"spinnerTipsEnabled": false,
+	"spinnerVerbs": {
+		"mode": "replace",
+		"verbs": [
+			"Thinking"
+		]
+	},
+	"tui": "fullscreen"
+}
