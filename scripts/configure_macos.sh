@@ -1,12 +1,6 @@
 # Unhide the Library folder
 chflags nohidden ~/Library
 
-# Expand save panel by default
-defaults write NSGlobalDomain NSNavPanelExpandedStateForSaveMode -bool true
-
-# Expand print panel by default
-defaults write NSGlobalDomain PMPrintingExpandedStateForPrint -bool true
-
 # Remove window shadow from screenshots
 defaults write com.apple.screencapture disable-shadow -bool true
 
