@@ -24,7 +24,6 @@
 [diff]
 	algorithm = histogram
 	wordRegex = [^[:space:]] # For Github-style word diffs
-	tool = Kaleidoscope
 	compaction-heuristic = true
 	colorMoved = plain
 	mnemonicPrefix = true
@@ -56,18 +55,11 @@
 [difftool]
 	prompt = false
 
-[difftool "Kaleidoscope"]
-	cmd = ksdiff --partial-changeset --relative-path \"$MERGED\" -- \"$LOCAL\" \"$REMOTE\"
-
 [merge]
 	conflictStyle = zdiff3
-	tool = Kaleidoscope
 
 [mergetool]
 	prompt = false
-
-[mergetool "Kaleidoscope"]
-	cmd = ksdiff --merge --output \"$MERGED\" --base \"$BASE\" -- \"$LOCAL\" \"$REMOTE\"
 
 [color]
 	ui          = auto
