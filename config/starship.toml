@@ -1,16 +1,16 @@
 add_newline = true
 
 format = """\
-  $directory\
-  $git_branch\
-  $git_commit\
-  $git_state\
-  $ruby\
-  $nodejs\
-  $cmd_duration\
-  $line_break\
-  $jobs\
-  $character\
+	$directory\
+	$git_branch\
+	$git_commit\
+	$git_state\
+	$ruby\
+	$nodejs\
+	$cmd_duration\
+	$line_break\
+	$jobs\
+	$character\
 """
 
 [character]
@@ -39,7 +39,7 @@ deleted = " "
 stashed = " "
 
 [nodejs]
-symbol = "  "
+symbol = " "
 
 [ruby]
-symbol = "  "
+symbol = " "
