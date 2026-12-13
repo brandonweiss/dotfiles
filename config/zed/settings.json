@@ -9,9 +9,10 @@
 {
 	"agent": {
 		"default_model": {
+			"effort": "high",
 			"provider": "anthropic",
-			"model": "claude-sonnet-4-5-latest",
-			"enable_thinking": false,
+			"model": "claude-opus-5-5",
+			"enable_thinking": true,
 		},
 		"default_profile": "write",
 		"dock": "left",
@@ -22,6 +23,9 @@
 	},
 	"agent_servers": {
 		"claude-acp": {
+			"default_config_options": {
+				"mode": "auto",
+			},
 			"type": "registry",
 		},
 	},
@@ -35,6 +39,7 @@
 	"colorize_brackets": true,
 	"confirm_quit": false,
 	"cursor_shape": "bar",
+	"diff_view_style": "unified",
 	"edit_predictions": {
 		"provider": "zed",
 		"mode": "subtle",
@@ -42,13 +47,33 @@
 			"proxy": null,
 			"proxy_no_verify": null,
 		},
-		"enabled_in_text_threads": false,
 	},
-	"experimental.theme_overrides": {},
+	"experimental.theme_overrides": {
+		"syntax": {
+			"comment": {
+				"font_style": "italic",
+			},
+			"comment.doc": {
+				"font_style": "italic",
+			},
+			"keyword": {
+				"font_style": "italic",
+			},
+			// "keyword.control": {
+			// 	"font_style": "italic",
+			// },
+		},
+	},
 	"file_types": {
 		"HTML+ERB": ["erb"],
 	},
 	"format_on_save": "on",
+	"formatter": {
+		"external": {
+			"command": "unexpand",
+			"arguments": ["-t", "2"],
+		},
+	},
 	"git_panel": {
 		"tree_view": true,
 		"dock": "left",
@@ -65,6 +90,14 @@
 		},
 		"Ruby": {
 			"language_servers": ["ruby-lsp", "!solargraph", "!rubocop"],
+		},
+		"TOML": {
+			"format_on_save": "off",
+			"hard_tabs": false,
+		},
+		"YAML": {
+			"format_on_save": "off",
+			"hard_tabs": false,
 		},
 	},
 	"lsp": {
@@ -89,6 +122,7 @@
 		"font_fallbacks": ["Symbols Nerd Font Mono"],
 	},
 	"theme": "One Dark",
+	"ui_font_family": ".ZedSans",
 	"use_autoclose": false,
 	"wrap_guides": [100, 120],
 }
