@@ -26,7 +26,6 @@ cask "raycast"
 cask "sloth"
 cask "tableplus"
 cask "transmission"
-cask "warp"
 cask "zed"
 
 mas "DaisyDisk", id: 411_643_860
