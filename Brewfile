@@ -9,7 +9,6 @@ brew "trash"
 
 cask "appcleaner"
 cask "backblaze"
-cask "cleanshot"
 cask "downie"
 cask "figma"
 cask "firefox@developer-edition"
