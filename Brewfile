@@ -28,7 +28,6 @@ cask "zed"
 
 mas "DaisyDisk", id: 411_643_860
 mas "Gifski", id: 1_351_639_930
-mas "Mactracker", id: 430_255_202
 mas "Monodraw", id: 920_404_675
 mas "Movist", id: 461_788_075
 mas "Parcel", id: 375_589_283
