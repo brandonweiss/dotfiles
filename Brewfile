@@ -30,5 +30,3 @@ mas "Parcel", id: 375_589_283
 mas "Permute", id: 1_444_998_321
 mas "Soulver 3", id: 1_508_732_804
 
-tap "brandonweiss/homebrew-tap"
-brew "brandonweiss/tap/git-aliae", args: ["HEAD"]

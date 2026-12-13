@@ -107,7 +107,7 @@
 	c   = commit -m
 	ca  = commit -a -m
 	cp  = commit -am 'cp'
-	amen = amend --no-edit
+	amen = commit --amend --no-edit
 	w   = whatchanged
 	sl  = shortlog -s -n
 	pf  = push --force-with-lease
