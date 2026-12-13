@@ -1,0 +1,46 @@
+# Ghostty config — tuned to match my Warp setup
+# Reload with Cmd+Shift+, (no restart needed)
+
+# --- Font (Warp: SF Mono, 16pt, normal weight) ---
+font-family = "SF Mono"
+font-size = 16
+# Warp uses roomier line spacing than Ghostty's default
+adjust-cell-height = 15%
+# SF Mono has no ❯ (starship's prompt char), so Ghostty falls back to a
+# font that draws it small. Pin it to a font with a full-size version.
+font-codepoint-map = U+276F=Symbols Nerd Font
+
+# --- Theme (Warp: Dracula) ---
+theme = Dracula
+
+# --- Spacing: Warp's padded look instead of text jammed against the edges ---
+window-padding-x = 16
+window-padding-y = 12
+window-padding-balance = true
+window-padding-color = extend
+
+# --- Window chrome ---
+# Tabs live in the titlebar, like Warp (Ghostty has no vertical tabs)
+macos-titlebar-style = tabs
+window-save-state = always
+
+# --- Splits (Warp: don't dim inactive panes) ---
+unfocused-split-opacity = 1.0
+
+# --- Cursor (Warp's input editor uses a bar) ---
+cursor-style = bar
+cursor-style-blink = true
+shell-integration-features = no-cursor,sudo,title
+
+# --- Keyboard ---
+# Make Option work as Alt so word-jumping/deleting works like in Warp
+macos-option-as-alt = true
+
+# --- Notifications (Warp: notify on commands longer than 30s) ---
+notify-on-command-finish = unfocused
+notify-on-command-finish-after = 30s
+notify-on-command-finish-action = bell,notify
+
+# --- Misc ---
+copy-on-select = clipboard
+mouse-hide-while-typing = true
