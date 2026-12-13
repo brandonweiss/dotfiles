@@ -4,9 +4,6 @@ chflags nohidden ~/Library
 # Remove window shadow from screenshots
 defaults write com.apple.screencapture disable-shadow -bool true
 
-# Enable full keyboard access for all controls (e.g. enable Tab in modal dialogs)
-# defaults write NSGlobalDomain AppleKeyboardUIMode -int 3
-
 # Disable animations on Emoji picker opening
 defaults write NSGlobalDomain NSAutomaticWindowAnimationsEnabled -bool false
 
