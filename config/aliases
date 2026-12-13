@@ -16,6 +16,5 @@ alias rs="rails server"
 
 # Miscellaneous
 # alias av="aversion ~/Code"
-# alias e="code"
 # alias pr="hub pull-request"
 # alias reload=". ~/.bash_profile"
