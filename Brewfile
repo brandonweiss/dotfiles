@@ -1,5 +1,6 @@
 brew "caddy"
 brew "fish"
+brew "gh"
 brew "git"
 brew "mas"
 brew "mise"
